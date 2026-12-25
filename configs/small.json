@@ -1,0 +1,15 @@
+{
+  "levels": 2,
+  "codewords": 8,
+  "bins": 4,
+  "latent": 12,
+  "hidden": 48,
+  "beta": 0.25,
+  "history": 8,
+  "width": 32,
+  "heads": 4,
+  "layers": 1,
+  "ff": 96,
+  "dropout": 0.1,
+  "seed": 25
+}
